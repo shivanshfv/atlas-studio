@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas Studio — Open canvas for world data</title>
+  <meta name="description" content="Drop in world data (CSV, GeoJSON, XLSX) and visualize it on an interactive map. Browser-only — your data never leaves the page." />
+  <meta property="og:title" content="Atlas Studio" />
+  <meta property="og:description" content="Drop in world data. See it on a map. No backend, no upload, no sign-up." />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>Atlas Studio</h1>
+      <p class="tagline">Drop in world data. See it on a map.</p>
+    </div>
+    <div class="header-actions">
+      <button id="export-btn" class="ghost-btn" title="Export current view">Export</button>
+      <button id="about-btn" class="ghost-btn">About</button>
+      <a class="gh-link" href="https://github.com/" target="_blank" rel="noopener" aria-label="View source on GitHub">★ GitHub</a>
+    </div>
+  </header>
+
+  <main>
+    <aside class="sidebar" id="sidebar">
+      <section class="sidebar-section">
+        <h2>Add data</h2>
+        <div class="add-actions">
+          <button class="primary-btn" data-welcome-action="browse">Browse files…</button>
+          <button class="ghost-btn" data-welcome-action="paste">Paste data</button>
+        </div>
+        <p class="hint">Drop a file anywhere on the page · CSV, GeoJSON, TopoJSON, XLSX</p>
+        <input id="file-input" type="file" accept=".csv,.tsv,.geojson,.json,.topojson,.xlsx,.xls" multiple hidden />
+      </section>
+
+      <section class="sidebar-section">
+        <h2>Sample data</h2>
+        <div class="sample-list" id="sample-list"></div>
+      </section>
+
+      <section class="sidebar-section">
+        <h2>Layers</h2>
+        <div id="datasets"></div>
+      </section>
+
+      <section class="sidebar-section">
+        <h2>Basemap</h2>
+        <select id="basemap-select">
+          <option value="darkmatter">CartoDB Dark Matter</option>
+          <option value="positron">CartoDB Positron (light)</option>
+          <option value="osm">OpenStreetMap</option>
+          <option value="esri-terrain">Esri Terrain</option>
+        </select>
+      </section>
+
+      <footer class="sidebar-footer">
+        <p>Open source · MIT</p>
+        <p>Your data stays in this browser. Nothing is uploaded.</p>
+      </footer>
+    </aside>
+
+    <div id="map" role="application" aria-label="Interactive map canvas"></div>
+
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle sidebar">☰</button>
+
+    <div id="welcome" class="welcome">
+      <div class="welcome-card">
+        <h2>Drop in world data. See it on a map.</h2>
+        <p class="welcome-sub">Browser-only — your data never leaves this page. No sign-up, no backend.</p>
+        <div class="welcome-cta">
+          <button class="primary-btn" data-welcome-action="browse">Browse files</button>
+          <button class="ghost-btn" data-welcome-action="paste">Paste data</button>
+        </div>
+        <p class="welcome-or">…or try a sample from the sidebar →</p>
+        <div class="welcome-types">
+          <div class="welcome-type">
+            <strong>CSV with lat/lon</strong>
+            <span>→ point map</span>
+          </div>
+          <div class="welcome-type">
+            <strong>CSV with country + value</strong>
+            <span>→ choropleth</span>
+          </div>
+          <div class="welcome-type">
+            <strong>GeoJSON / TopoJSON</strong>
+            <span>→ rendered as-is</span>
+          </div>
+          <div class="welcome-type">
+            <strong>XLSX</strong>
+            <span>→ treated like CSV</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="dropzone" class="dropzone">
+      <div class="dropzone-inner">
+        <div class="dropzone-icon">📥</div>
+        <p>Drop to load</p>
+      </div>
+    </div>
+
+    <div id="status" class="status" hidden></div>
+  </main>
+
+  <div class="modal" id="paste-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <h2>Paste data</h2>
+      <p class="modal-sub">CSV, GeoJSON, or TopoJSON. Auto-detected.</p>
+      <label class="modal-field">Name <input id="paste-name" type="text" placeholder="My data" /></label>
+      <label class="modal-field">Data <textarea id="paste-text" rows="12" placeholder="country,population
+USA,332000000
+China,1412000000
+..."></textarea></label>
+      <div class="modal-actions">
+        <button class="ghost-btn" id="paste-cancel">Cancel</button>
+        <button class="primary-btn" id="paste-load">Load</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="about-modal" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal aria-label="Close">×</button>
+      <h2>About Atlas Studio</h2>
+      <p>
+        An open canvas for visualizing world data on a map. Drop in CSV, GeoJSON,
+        TopoJSON, or XLSX — get an interactive layer you can style, restyle, and
+        layer with other data.
+      </p>
+
+      <h3>What it does</h3>
+      <ul>
+        <li><strong>CSV with lat/lon</strong> renders as points. Size and color by any column.</li>
+        <li><strong>CSV with a country column</strong> (name, ISO2, ISO3) auto-joins to world country boundaries → choropleth.</li>
+        <li><strong>GeoJSON / TopoJSON</strong> renders directly. Lines, polygons, points all supported.</li>
+        <li><strong>Multiple datasets</strong> can be loaded at once. Each gets its own controls.</li>
+        <li><strong>Point modes:</strong> circles, clustered, or heatmap.</li>
+        <li><strong>14 color schemes</strong> — viridis family, ColorBrewer ramps, categorical.</li>
+      </ul>
+
+      <h3>Privacy</h3>
+      <p>
+        Everything runs in your browser. Your data is never uploaded anywhere.
+        Close the tab and it's gone. The only network calls are for basemap
+        tiles (OpenStreetMap / Carto / Esri) and, if you load an XLSX file,
+        a one-time fetch of the spreadsheet parser.
+      </p>
+
+      <h3>Limitations</h3>
+      <ul>
+        <li>Country boundaries use Natural Earth 110m — fine for world-scale, coarse if you zoom in close.</li>
+        <li>Very large datasets (&gt;100K features) may slow the browser. Use clustering or heatmap mode.</li>
+        <li>PNG export is on the roadmap — for now use your OS screenshot (⌘⇧4 on macOS).</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.heat@0.2.0/dist/leaflet-heat.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

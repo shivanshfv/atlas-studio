@@ -1,0 +1,190 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Major Subsea Communication Cables",
+    "source": "Curated from TeleGeography Submarine Cable Map (public references) and operator disclosures. Coordinates are approximate routes.",
+    "updated": "2026-05"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MAREA",
+        "operators": "Meta, Microsoft, Telxius",
+        "rfs": 2018,
+        "capacity_tbps": 224,
+        "length_km": 6605,
+        "endpoints": "Virginia Beach, USA – Bilbao, Spain"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-75.97, 36.85], [-65, 38], [-50, 40], [-30, 42], [-15, 43], [-3, 43.26]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dunant",
+        "operators": "Google",
+        "rfs": 2021,
+        "capacity_tbps": 250,
+        "length_km": 6400,
+        "endpoints": "Virginia Beach, USA – Saint-Hilaire-de-Riez, France"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-75.97, 36.85], [-60, 39], [-40, 43], [-20, 46], [-5, 46.7], [-1.95, 46.72]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Grace Hopper",
+        "operators": "Google",
+        "rfs": 2022,
+        "capacity_tbps": 352,
+        "length_km": 7200,
+        "endpoints": "Shirley, NY, USA – Bude, UK / Bilbao, Spain"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-72.87, 40.79], [-55, 44], [-35, 47], [-15, 49], [-4.55, 50.83]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "2Africa",
+        "operators": "Meta, China Mobile, MTN, Orange, Vodafone, others",
+        "rfs": 2024,
+        "capacity_tbps": 180,
+        "length_km": 45000,
+        "endpoints": "Pan-African ring connecting Europe, Africa, Asia"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-9.14, 38.72], [-15, 28], [-17, 14], [-13, 8], [3, 6], [8, 4], [9, -4], [13, -22], [18, -34], [31, -30], [40, -20], [42, -5], [43, 11], [49, 13], [55, 23], [56, 26], [72, 19], [72.8, 18.9]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "SEA-ME-WE 6",
+        "operators": "Consortium incl. Bharti Airtel, Singtel, Microsoft, Orange, Telecom Egypt",
+        "rfs": 2025,
+        "capacity_tbps": 126,
+        "length_km": 19200,
+        "endpoints": "Singapore – Marseille, France"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[103.85, 1.29], [99, 6], [90, 13], [80, 13], [73, 17], [55, 22], [49, 15], [43, 12], [37, 22], [33, 30], [32, 31.5], [25, 35], [10, 38], [5.37, 43.3]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "FLAG Atlantic-1 (FA-1)",
+        "operators": "Reliance Globalcom",
+        "rfs": 2001,
+        "capacity_tbps": 4.8,
+        "length_km": 14500,
+        "endpoints": "New York, USA – London, UK – Paris, France"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-74.0, 40.7], [-60, 43], [-40, 47], [-20, 50], [-5, 50.5], [0.0, 51.5]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hibernia Express",
+        "operators": "Aqua Comms",
+        "rfs": 2015,
+        "capacity_tbps": 53,
+        "length_km": 4600,
+        "endpoints": "Halifax, Canada – Cork, Ireland"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-63.57, 44.65], [-45, 49], [-25, 52], [-10, 52], [-8.47, 51.9]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PEACE Cable",
+        "operators": "PEACE Cable International Network Co.",
+        "rfs": 2022,
+        "capacity_tbps": 96,
+        "length_km": 21500,
+        "endpoints": "Pakistan – East Africa – France"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[67.0, 24.9], [62, 22], [55, 20], [49, 12], [43, 6], [40, 0], [39.65, -4.05], [32, -10], [32, 30], [10, 38], [5.37, 43.3]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "JUPITER",
+        "operators": "Amazon, Meta, NTT, PCCW, PLDT, Softbank",
+        "rfs": 2020,
+        "capacity_tbps": 60,
+        "length_km": 14000,
+        "endpoints": "Maruyama, Japan – Daet, Philippines – Hermosa Beach, USA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[139.96, 35.0], [155, 30], [-170, 25], [-150, 28], [-130, 30], [-118.4, 33.86]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bifrost",
+        "operators": "Meta, Keppel, Telin",
+        "rfs": 2024,
+        "capacity_tbps": 144,
+        "length_km": 15000,
+        "endpoints": "Singapore – Indonesia – Guam – California, USA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[103.85, 1.29], [115, -5], [130, -2], [144.79, 13.44], [-160, 15], [-140, 25], [-122.5, 37.7]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trans-Pacific Express (TPE)",
+        "operators": "AT&T, China Telecom, China Unicom, KT, Verizon, Chunghwa Telecom",
+        "rfs": 2008,
+        "capacity_tbps": 5.12,
+        "length_km": 17700,
+        "endpoints": "Qingdao, China – Tanshui, Taiwan – Keoje, S. Korea – Toyohashi, Japan – Nedonna Beach, USA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[120.32, 36.07], [128, 35], [137, 35], [155, 38], [-170, 42], [-150, 44], [-130, 45], [-123.9, 45.7]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Equiano",
+        "operators": "Google",
+        "rfs": 2023,
+        "capacity_tbps": 144,
+        "length_km": 15000,
+        "endpoints": "Lisbon, Portugal – Lagos, Nigeria – Cape Town, South Africa"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [[-9.14, 38.72], [-13, 30], [-17, 14], [-6, 8], [3.38, 6.45], [9, -2], [12, -10], [16, -20], [18, -28], [18.42, -33.92]]
+      }
+    }
+  ]
+}

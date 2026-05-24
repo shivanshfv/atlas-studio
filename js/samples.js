@@ -1,0 +1,60 @@
+/* Built-in sample datasets the user can load with one click. */
+
+export const SAMPLES = [
+  {
+    id: "world-population",
+    label: "World Population (Choropleth)",
+    desc: "Population by country, 2023 World Bank estimates.",
+    file: "data/samples/world-population.csv",
+    icon: "🌍",
+    suggested: { colorBy: "population", colorScheme: "ylorrd" },
+  },
+  {
+    id: "earthquakes",
+    label: "Recent Significant Earthquakes",
+    desc: "Magnitude 6+ earthquakes, last decade (USGS-derived sample).",
+    file: "data/samples/earthquakes.csv",
+    icon: "🌋",
+    suggested: { colorBy: "magnitude", sizeBy: "magnitude", colorScheme: "ylorrd", maxSize: 16 },
+  },
+  {
+    id: "ports",
+    label: "Top Container Ports",
+    desc: "Top 30 ports by TEU throughput.",
+    file: "data/samples/ports.geojson",
+    icon: "⚓",
+    suggested: { colorScheme: "blues", sizeBy: "teu_millions", maxSize: 14 },
+  },
+  {
+    id: "subsea",
+    label: "Subsea Cables",
+    desc: "Major transoceanic fiber backbones.",
+    file: "data/samples/subsea-cables.geojson",
+    icon: "📡",
+    suggested: { color: "#4cc9f0" },
+  },
+  {
+    id: "pipelines",
+    label: "Oil & Gas Pipelines",
+    desc: "Major hydrocarbon trunk lines.",
+    file: "data/samples/pipelines.geojson",
+    icon: "🛢️",
+    suggested: { color: "#ffd166" },
+  },
+  {
+    id: "rail",
+    label: "Rail Corridors",
+    desc: "Long-distance freight + HSR.",
+    file: "data/samples/rail.geojson",
+    icon: "🚆",
+    suggested: { color: "#f4a261" },
+  },
+  {
+    id: "power",
+    label: "HVDC Power Links",
+    desc: "Major high-voltage DC interconnectors.",
+    file: "data/samples/power-grids.geojson",
+    icon: "⚡",
+    suggested: { color: "#b388ff" },
+  },
+];

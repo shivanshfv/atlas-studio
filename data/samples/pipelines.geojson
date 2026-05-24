@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Major Oil and Gas Pipelines",
+    "source": "Curated from operator disclosures, Global Energy Monitor, EIA, and public references. Routes are simplified.",
+    "updated": "2026-05"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Trans-Alaska Pipeline System (TAPS)", "commodity": "Crude oil", "length_km": 1287, "operator": "Alyeska Pipeline Service Co.", "commissioned": 1977 },
+      "geometry": { "type": "LineString", "coordinates": [[-148.46, 70.32], [-149.50, 69.10], [-149.20, 66.00], [-148.50, 64.80], [-146.35, 63.78], [-145.30, 62.30], [-146.36, 61.13]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Druzhba Pipeline", "commodity": "Crude oil", "length_km": 4000, "operator": "Transneft", "commissioned": 1964 },
+      "geometry": { "type": "LineString", "coordinates": [[52.30, 53.20], [49, 54], [43, 53], [34, 52], [27, 52], [23.7, 52.4], [21, 52], [15, 51.5], [12.5, 51.5], [11.6, 51.5], [16, 49.2], [17.1, 48.1]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Nord Stream 1", "commodity": "Natural gas", "length_km": 1224, "operator": "Nord Stream AG", "commissioned": 2011, "status": "Inactive (2022 sabotage)" },
+      "geometry": { "type": "LineString", "coordinates": [[28.81, 60.13], [27, 59.5], [22, 59], [18, 58], [15, 56], [13.6, 54.14]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Nord Stream 2", "commodity": "Natural gas", "length_km": 1234, "operator": "Nord Stream 2 AG", "commissioned": 2021, "status": "Inactive" },
+      "geometry": { "type": "LineString", "coordinates": [[28.81, 60.13], [27, 59.3], [22, 58.8], [18, 57.8], [15, 55.8], [13.65, 54.13]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "TurkStream", "commodity": "Natural gas", "length_km": 930, "operator": "Gazprom / South Stream Transport", "commissioned": 2020 },
+      "geometry": { "type": "LineString", "coordinates": [[37.79, 44.62], [36, 43], [33, 42], [30, 42], [28.95, 41.51]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Power of Siberia", "commodity": "Natural gas", "length_km": 3000, "operator": "Gazprom", "commissioned": 2019 },
+      "geometry": { "type": "LineString", "coordinates": [[122.0, 60.5], [124, 58], [127, 55], [130, 52], [127.5, 50.3], [125, 47], [123, 45], [121.6, 40.8], [116.4, 39.9]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Yamal–Europe Pipeline", "commodity": "Natural gas", "length_km": 4196, "operator": "Gazprom / EuRoPol GAZ", "commissioned": 1999 },
+      "geometry": { "type": "LineString", "coordinates": [[68.6, 67.4], [60, 64], [50, 60], [40, 58], [32, 55], [27, 53], [23.7, 52.4], [19, 52], [14.5, 52.5], [10.5, 52.4]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Trans-Mediterranean Pipeline (Transmed)", "commodity": "Natural gas", "length_km": 2475, "operator": "Sonatrach / Eni", "commissioned": 1983 },
+      "geometry": { "type": "LineString", "coordinates": [[5.9, 31.7], [7.5, 33.5], [10.5, 36.5], [11.8, 37.5], [12.5, 38.0], [13.4, 38.1], [14.2, 41.4], [12.5, 41.9]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Baku–Tbilisi–Ceyhan (BTC)", "commodity": "Crude oil", "length_km": 1768, "operator": "BP-led consortium", "commissioned": 2006 },
+      "geometry": { "type": "LineString", "coordinates": [[49.87, 40.41], [46, 41], [44.8, 41.7], [42.5, 41.5], [40, 41], [37, 40], [35.8, 36.6]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Keystone Pipeline (Hardisty–Cushing)", "commodity": "Crude oil", "length_km": 3461, "operator": "TC Energy", "commissioned": 2010 },
+      "geometry": { "type": "LineString", "coordinates": [[-111.34, 52.65], [-106.67, 52.13], [-101.30, 49.90], [-97.50, 47.10], [-96.50, 43.50], [-94.00, 40.00], [-96.77, 35.99]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Dakota Access Pipeline", "commodity": "Crude oil", "length_km": 1886, "operator": "Energy Transfer Partners", "commissioned": 2017 },
+      "geometry": { "type": "LineString", "coordinates": [[-103.41, 47.94], [-100.79, 46.81], [-96.78, 43.55], [-93.62, 41.59], [-90.20, 38.63], [-89.95, 38.06], [-89.04, 37.93]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Trans Mountain Pipeline", "commodity": "Crude oil", "length_km": 1147, "operator": "Trans Mountain Corporation", "commissioned": 1953 },
+      "geometry": { "type": "LineString", "coordinates": [[-113.49, 53.55], [-118.08, 52.88], [-120.34, 50.67], [-122.34, 49.20], [-123.10, 49.29]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "West–East Gas Pipeline (China)", "commodity": "Natural gas", "length_km": 4000, "operator": "PetroChina / CNPC", "commissioned": 2004 },
+      "geometry": { "type": "LineString", "coordinates": [[75.99, 39.47], [80, 41], [87, 44], [95, 41], [103, 38], [108, 36], [113, 34], [118, 32], [121.47, 31.23]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Central Asia–China Gas Pipeline", "commodity": "Natural gas", "length_km": 1833, "operator": "CNPC / partners", "commissioned": 2009 },
+      "geometry": { "type": "LineString", "coordinates": [[60.10, 41.74], [64, 41], [69, 41.3], [73, 41], [76, 42.9], [80, 43.2], [82.4, 43.9]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "EastMed Gas Pipeline (proposed)", "commodity": "Natural gas", "length_km": 1900, "operator": "IGI Poseidon", "commissioned": null, "status": "Proposed" },
+      "geometry": { "type": "LineString", "coordinates": [[34.78, 32.08], [33.5, 34.8], [27, 35.5], [23, 35.5], [21, 38], [19, 40.5], [18.5, 40.2]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "TANAP / TAP Corridor", "commodity": "Natural gas", "length_km": 1850, "operator": "TANAP / TAP consortia", "commissioned": 2020 },
+      "geometry": { "type": "LineString", "coordinates": [[43.40, 39.66], [41, 39.7], [38, 39.5], [35, 39.6], [32, 39.6], [29, 40], [27, 40.5], [25, 40.7], [22, 40.9], [20.5, 41], [19.5, 41.3], [18.5, 40.5]] }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Not Found · Atlas Studio</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --panel: #161c24;
+      --border: #2a3340;
+      --text: #e8ecf1;
+      --text-dim: #9aa5b4;
+      --accent: #6cc7ff;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; height: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--text);
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; padding: 20px;
+    }
+    .card {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 48px 56px; max-width: 460px; text-align: center;
+    }
+    h1 { font-size: 64px; margin: 0 0 8px; font-weight: 600; letter-spacing: -0.02em; color: var(--accent); }
+    h2 { font-size: 20px; margin: 0 0 16px; font-weight: 500; }
+    p { color: var(--text-dim); font-size: 14px; line-height: 1.6; margin: 0 0 24px; }
+    a {
+      display: inline-block;
+      background: var(--accent); color: #06121b;
+      padding: 10px 20px; border-radius: 6px;
+      text-decoration: none; font-weight: 500; font-size: 14px;
+    }
+    a:hover { background: #82d3ff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>404</h1>
+    <h2>Off the map</h2>
+    <p>This page doesn't exist. The data you're looking for might be in the atlas itself — try loading it there.</p>
+    <a href="/">Back to Atlas Studio</a>
+  </div>
+</body>
+</html>

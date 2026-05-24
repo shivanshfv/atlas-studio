@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Major Long-Distance Rail Corridors",
+    "source": "Curated from operator route maps and public references. Lines are simplified.",
+    "updated": "2026-05"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Trans-Siberian Railway", "country": "Russia", "length_km": 9289, "type": "Mixed (passenger + freight)" },
+      "geometry": { "type": "LineString", "coordinates": [[37.62, 55.75], [44, 56], [56, 58], [73, 55], [83, 53], [92, 56], [104, 52], [113, 52], [122, 51], [131, 49], [135, 48.5], [131.9, 43.12]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Trans-Mongolian Railway", "country": "Russia–Mongolia–China", "length_km": 7621, "type": "Mixed" },
+      "geometry": { "type": "LineString", "coordinates": [[37.62, 55.75], [56, 58], [73, 55], [92, 56], [104, 52], [106.9, 51.8], [106.9, 47.9], [113, 41], [116.4, 39.9]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "China–Europe Railway Express (Yiwu–Madrid)", "country": "China–EU", "length_km": 13052, "type": "Freight" },
+      "geometry": { "type": "LineString", "coordinates": [[120.07, 29.31], [108, 34], [95, 40], [87, 44], [77, 43], [65, 50], [50, 51], [37, 55], [30, 54], [20, 52], [10, 52], [0, 50], [-4, 45], [-3.7, 40.4]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tōkaidō Shinkansen", "country": "Japan", "length_km": 515, "type": "High-speed passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[139.77, 35.68], [139.30, 35.36], [138.39, 34.97], [137.73, 35.18], [136.88, 35.17], [135.76, 34.99], [135.50, 34.70]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "LGV Sud-Est (TGV Paris–Marseille)", "country": "France", "length_km": 750, "type": "High-speed passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[2.35, 48.85], [3.5, 47.8], [4.85, 45.75], [4.83, 43.95], [5.37, 43.30]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Beijing–Guangzhou HSR", "country": "China", "length_km": 2298, "type": "High-speed passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[116.40, 39.90], [114.50, 38.04], [113.65, 34.76], [114.30, 30.59], [112.94, 28.23], [113.27, 23.13]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Beijing–Shanghai HSR", "country": "China", "length_km": 1318, "type": "High-speed passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[116.40, 39.90], [117.20, 39.13], [117.36, 36.65], [118.79, 32.06], [120.62, 31.30], [121.47, 31.23]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Indian Pacific (Sydney–Perth)", "country": "Australia", "length_km": 4352, "type": "Passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[151.21, -33.87], [146.81, -34.05], [138.60, -34.93], [134.55, -32.49], [125.50, -32.20], [116.00, -31.95]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Union Pacific (Chicago–Oakland)", "country": "USA", "length_km": 3318, "type": "Freight" },
+      "geometry": { "type": "LineString", "coordinates": [[-87.63, 41.88], [-95.94, 41.26], [-104.99, 41.13], [-111.89, 40.76], [-115.18, 36.17], [-119.77, 36.74], [-122.27, 37.80]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Canadian Pacific Transcontinental (Montreal–Vancouver)", "country": "Canada", "length_km": 4633, "type": "Freight" },
+      "geometry": { "type": "LineString", "coordinates": [[-73.57, 45.50], [-79.38, 43.65], [-89.27, 48.38], [-97.14, 49.90], [-106.67, 52.13], [-113.49, 53.55], [-118.08, 52.88], [-123.12, 49.28]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "East Coast Main Line (London–Edinburgh)", "country": "UK", "length_km": 632, "type": "Passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[-0.13, 51.53], [-0.21, 52.20], [-1.15, 53.96], [-1.55, 54.97], [-3.19, 55.95]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "California Zephyr (Chicago–Emeryville)", "country": "USA", "length_km": 3924, "type": "Passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[-87.63, 41.88], [-90.20, 38.63], [-94.58, 39.10], [-104.99, 39.74], [-111.89, 40.76], [-115.78, 39.55], [-119.77, 39.16], [-122.27, 37.83]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Eurostar (London–Paris–Brussels)", "country": "UK–France–Belgium", "length_km": 492, "type": "High-speed passenger" },
+      "geometry": { "type": "LineString", "coordinates": [[-0.13, 51.53], [1.85, 50.95], [2.35, 48.85], [4.35, 50.85]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Standard Gauge Railway (Mombasa–Nairobi)", "country": "Kenya", "length_km": 472, "type": "Mixed" },
+      "geometry": { "type": "LineString", "coordinates": [[39.66, -4.05], [38.55, -3.40], [37.66, -3.35], [36.82, -1.29]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Belt and Road — China–Laos Railway", "country": "China–Laos", "length_km": 1035, "type": "Mixed" },
+      "geometry": { "type": "LineString", "coordinates": [[102.71, 25.04], [101.52, 22.78], [102.13, 21.43], [102.60, 17.97]] }
+    }
+  ]
+}

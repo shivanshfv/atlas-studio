@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Major HVDC Interconnectors and Grid Links",
+    "source": "Curated from operator disclosures, ENTSO-E, NERC, and public references. Routes are simplified.",
+    "updated": "2026-05"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Pacific DC Intertie", "capacity_mw": 3220, "voltage_kv": 500, "type": "HVDC", "endpoints": "Celilo, OR – Sylmar, CA, USA", "commissioned": 1970 },
+      "geometry": { "type": "LineString", "coordinates": [[-120.83, 45.62], [-121, 42], [-119.5, 38], [-118.49, 34.31]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Itaipu HVDC", "capacity_mw": 6300, "voltage_kv": 600, "type": "HVDC", "endpoints": "Foz do Iguaçu – São Roque, Brazil", "commissioned": 1984 },
+      "geometry": { "type": "LineString", "coordinates": [[-54.59, -25.45], [-50, -24], [-47, -23.5], [-46.96, -23.53]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Rio Madeira HVDC", "capacity_mw": 6300, "voltage_kv": 600, "type": "HVDC", "endpoints": "Porto Velho – Araraquara, Brazil", "commissioned": 2013 },
+      "geometry": { "type": "LineString", "coordinates": [[-63.90, -8.76], [-58, -12], [-52, -17], [-48.18, -21.79]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Changji–Guquan UHVDC", "capacity_mw": 12000, "voltage_kv": 1100, "type": "UHVDC", "endpoints": "Changji, Xinjiang – Guquan, Anhui, China", "commissioned": 2019 },
+      "geometry": { "type": "LineString", "coordinates": [[87.30, 44.01], [95, 42], [103, 38], [110, 35], [115, 32], [117.94, 30.95]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Jinping–Sunan UHVDC", "capacity_mw": 7200, "voltage_kv": 800, "type": "UHVDC", "endpoints": "Jinping, Sichuan – Sunan, Jiangsu, China", "commissioned": 2012 },
+      "geometry": { "type": "LineString", "coordinates": [[101.63, 28.18], [105, 29], [110, 30], [115, 31], [120.59, 31.30]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "NorNed", "capacity_mw": 700, "voltage_kv": 450, "type": "HVDC submarine", "endpoints": "Feda, Norway – Eemshaven, Netherlands", "commissioned": 2008 },
+      "geometry": { "type": "LineString", "coordinates": [[7.20, 58.31], [6.5, 57], [6, 55], [6.4, 53.45]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "BritNed", "capacity_mw": 1000, "voltage_kv": 450, "type": "HVDC submarine", "endpoints": "Isle of Grain, UK – Maasvlakte, Netherlands", "commissioned": 2011 },
+      "geometry": { "type": "LineString", "coordinates": [[0.71, 51.45], [2.5, 51.7], [4.05, 51.97]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "IFA (Interconnexion France–Angleterre)", "capacity_mw": 2000, "voltage_kv": 270, "type": "HVDC submarine", "endpoints": "Folkestone, UK – Sangatte, France", "commissioned": 1986 },
+      "geometry": { "type": "LineString", "coordinates": [[1.20, 51.08], [1.55, 50.92], [1.74, 50.94]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "North Sea Link", "capacity_mw": 1400, "voltage_kv": 525, "type": "HVDC submarine", "endpoints": "Blyth, UK – Kvilldal, Norway", "commissioned": 2021 },
+      "geometry": { "type": "LineString", "coordinates": [[-1.51, 55.13], [0, 57], [3, 58.5], [6.62, 59.51]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Viking Link", "capacity_mw": 1400, "voltage_kv": 525, "type": "HVDC submarine", "endpoints": "Bicker Fen, UK – Revsing, Denmark", "commissioned": 2024 },
+      "geometry": { "type": "LineString", "coordinates": [[-0.18, 52.96], [3, 54], [6, 55], [9.20, 55.50]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Basslink", "capacity_mw": 500, "voltage_kv": 400, "type": "HVDC submarine", "endpoints": "Loy Yang, Victoria – George Town, Tasmania, Australia", "commissioned": 2006 },
+      "geometry": { "type": "LineString", "coordinates": [[146.57, -38.26], [146.8, -39.5], [146.83, -41.10]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "HVDC Inga–Shaba", "capacity_mw": 560, "voltage_kv": 500, "type": "HVDC", "endpoints": "Inga – Kolwezi, DR Congo", "commissioned": 1982 },
+      "geometry": { "type": "LineString", "coordinates": [[13.62, -5.51], [18, -8], [22, -10], [25.47, -10.72]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Cahora Bassa HVDC", "capacity_mw": 1920, "voltage_kv": 533, "type": "HVDC", "endpoints": "Cahora Bassa, Mozambique – Apollo, South Africa", "commissioned": 1979 },
+      "geometry": { "type": "LineString", "coordinates": [[32.70, -15.59], [31, -19], [29, -23], [28.42, -25.84]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "HVDC Cross-Sound Cable", "capacity_mw": 330, "voltage_kv": 150, "type": "HVDC submarine", "endpoints": "New Haven, CT – Brookhaven, NY, USA", "commissioned": 2002 },
+      "geometry": { "type": "LineString", "coordinates": [[-72.92, 41.30], [-72.9, 41.1], [-72.91, 40.92]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Quebec–New England Transmission", "capacity_mw": 2000, "voltage_kv": 450, "type": "HVDC", "endpoints": "Radisson, QC – Sandy Pond, MA, USA", "commissioned": 1990 },
+      "geometry": { "type": "LineString", "coordinates": [[-77.62, 53.79], [-75, 50], [-73, 47], [-72, 44], [-71.41, 42.40]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Western HVDC Link (UK)", "capacity_mw": 2200, "voltage_kv": 600, "type": "HVDC submarine", "endpoints": "Hunterston, Scotland – Connah's Quay, Wales", "commissioned": 2018 },
+      "geometry": { "type": "LineString", "coordinates": [[-4.89, 55.74], [-4.5, 54.5], [-3.2, 53.21]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Champa–Kurukshetra HVDC", "capacity_mw": 3000, "voltage_kv": 800, "type": "UHVDC", "endpoints": "Champa, Chhattisgarh – Kurukshetra, Haryana, India", "commissioned": 2017 },
+      "geometry": { "type": "LineString", "coordinates": [[82.66, 22.04], [80, 25], [78, 27], [76.85, 29.97]] }
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+iso3,country,population,gdp_usd_billions,continent
+CHN,China,1411750000,17963,Asia
+IND,India,1428627663,3737,Asia
+USA,United States,334914895,27360,North America
+IDN,Indonesia,277534122,1371,Asia
+PAK,Pakistan,240485658,375,Asia
+NGA,Nigeria,223804632,363,Africa
+BRA,Brazil,216422446,2173,South America
+BGD,Bangladesh,172954319,446,Asia
+RUS,Russia,143826130,2240,Europe
+MEX,Mexico,128455567,1789,North America
+ETH,Ethiopia,126527060,156,Africa
+JPN,Japan,125124989,4231,Asia
+PHL,Philippines,117337368,437,Asia
+EGY,Egypt,112716598,398,Africa
+VNM,Vietnam,98858950,430,Asia
+COD,Democratic Republic of the Congo,102262808,69,Africa
+IRN,Iran,89172767,367,Asia
+TUR,Turkey,85816199,1108,Asia
+DEU,Germany,84482267,4456,Europe
+THA,Thailand,71801279,514,Asia
+GBR,United Kingdom,67736802,3340,Europe
+TZA,Tanzania,67438106,84,Africa
+FRA,France,64756584,3030,Europe
+ZAF,South Africa,60414495,377,Africa
+ITA,Italy,58761146,2255,Europe
+KEN,Kenya,55100586,113,Africa
+MMR,Myanmar,54577998,67,Asia
+COL,Colombia,52085168,364,South America
+KOR,South Korea,51784059,1713,Asia
+UGA,Uganda,48582333,49,Africa
+SDN,Sudan,48109006,109,Africa
+ESP,Spain,47519628,1582,Europe
+ARG,Argentina,45773884,632,South America
+DZA,Algeria,45606480,239,Africa
+IRQ,Iraq,45504560,254,Asia
+AFG,Afghanistan,42239854,20,Asia
+POL,Poland,41026067,842,Europe
+CAN,Canada,40097761,2140,North America
+MAR,Morocco,37840044,144,Africa
+SAU,Saudi Arabia,36947025,1108,Asia
+UKR,Ukraine,36744634,178,Europe
+UZB,Uzbekistan,35648100,80,Asia
+PER,Peru,34352719,267,South America
+AGO,Angola,36684202,84,Africa
+MYS,Malaysia,34308525,431,Asia
+MOZ,Mozambique,33897354,21,Africa
+GHA,Ghana,33475870,73,Africa
+YEM,Yemen,34449825,21,Asia
+NPL,Nepal,30896590,41,Asia
+VEN,Venezuela,28838499,92,South America
+MDG,Madagascar,30325732,16,Africa
+CMR,Cameroon,28647293,46,Africa
+PRK,North Korea,26160821,18,Asia
+LKA,Sri Lanka,21893579,84,Asia
+NER,Niger,27202843,16,Africa
+AUS,Australia,26439111,1688,Oceania
+BFA,Burkina Faso,23251485,20,Africa
+SYR,Syria,23227014,23,Asia
+MLI,Mali,23293698,21,Africa
+ROU,Romania,19051562,348,Europe
+KAZ,Kazakhstan,19606633,260,Asia
+CHL,Chile,19629590,335,South America
+MWI,Malawi,20931751,13,Africa
+ZMB,Zambia,20569737,28,Africa
+GTM,Guatemala,18092026,103,North America
+ECU,Ecuador,18190484,118,South America
+NLD,Netherlands,17618299,1118,Europe
+SEN,Senegal,17763163,32,Africa
+TCD,Chad,18278568,18,Africa
+KHM,Cambodia,16944826,32,Asia
+ZWE,Zimbabwe,16665409,32,Africa
+SOM,Somalia,18143378,11,Africa
+GIN,Guinea,14190612,22,Africa
+RWA,Rwanda,14094683,13,Africa
+TUN,Tunisia,12458223,47,Africa
+BEN,Benin,13712828,19,Africa
+BEL,Belgium,11793341,627,Europe
+BDI,Burundi,13238559,3,Africa
+HTI,Haiti,11724763,21,North America
+CUB,Cuba,11194449,107,North America
+BOL,Bolivia,12388571,46,South America
+TJK,Tajikistan,10143543,12,Asia
+SSD,South Sudan,11088796,11,Africa
+GRC,Greece,10341278,242,Europe
+JOR,Jordan,11337052,50,Asia
+DOM,Dominican Republic,11332972,121,North America
+AZE,Azerbaijan,10412651,78,Asia
+TGO,Togo,9053799,9,Africa
+CZE,Czechia,10873689,330,Europe
+HUN,Hungary,9676135,213,Europe
+SWE,Sweden,10612086,599,Europe
+BLR,Belarus,9498238,73,Europe
+SLE,Sierra Leone,8791092,4,Africa
+LBY,Libya,7048688,40,Africa
+AUT,Austria,8958960,516,Europe
+SRB,Serbia,6664449,75,Europe
+PRY,Paraguay,6861524,42,South America
+LAO,Laos,7633779,15,Asia
+NIC,Nicaragua,7046310,17,North America
+ISR,Israel,9174520,521,Asia
+HND,Honduras,10593798,32,North America
+CHE,Switzerland,8770000,884,Europe
+BGR,Bulgaria,6687717,90,Europe
+ARE,United Arab Emirates,9516871,509,Asia
+KGZ,Kyrgyzstan,6735347,12,Asia
+TKM,Turkmenistan,7305031,76,Asia
+SLV,El Salvador,6364943,32,North America
+PNG,Papua New Guinea,10329931,30,Oceania
+DNK,Denmark,5910913,405,Europe
+FIN,Finland,5540720,300,Europe
+COG,Republic of the Congo,6106869,15,Africa
+SGP,Singapore,5917648,497,Asia
+NOR,Norway,5474360,485,Europe
+LBN,Lebanon,5353930,18,Asia
+PSE,Palestine,5371230,18,Asia
+NZL,New Zealand,5223100,252,Oceania
+CAF,Central African Republic,5742315,3,Africa
+IRL,Ireland,5056935,545,Europe
+MRT,Mauritania,4862989,10,Africa
+ERI,Eritrea,3748902,2,Africa
+LBR,Liberia,5418377,4,Africa
+OMN,Oman,4644384,108,Asia
+CRI,Costa Rica,5180829,86,North America
+PAN,Panama,4468087,82,North America
+KWT,Kuwait,4310108,164,Asia
+GEO,Georgia,3728282,30,Asia
+URY,Uruguay,3423108,77,South America
+HRV,Croatia,3848160,79,Europe
+BIH,Bosnia and Herzegovina,3210847,27,Europe
+MNG,Mongolia,3447157,19,Asia
+ARM,Armenia,2777970,25,Asia
+JAM,Jamaica,2825544,18,North America
+QAT,Qatar,3019165,236,Asia
+ALB,Albania,2745972,23,Europe
+LTU,Lithuania,2718352,80,Europe
+NAM,Namibia,2604172,12,Africa
+GMB,Gambia,2773168,2,Africa
+GAB,Gabon,2417008,21,Africa
+BWA,Botswana,2675352,20,Africa
+LSO,Lesotho,2330318,2,Africa
+GNB,Guinea-Bissau,2150842,2,Africa
+SVN,Slovenia,2118697,68,Europe
+MKD,North Macedonia,2085679,15,Europe
+LVA,Latvia,1830211,46,Europe
+GNQ,Equatorial Guinea,1714671,12,Africa
+TTO,Trinidad and Tobago,1534937,29,North America
+EST,Estonia,1322765,40,Europe
+TLS,Timor-Leste,1360596,2,Asia
+MUS,Mauritius,1260934,15,Africa
+CYP,Cyprus,1260138,32,Europe
+SWZ,Eswatini,1210822,5,Africa
+DJI,Djibouti,1136455,4,Africa
+FJI,Fiji,936375,5,Oceania
+BTN,Bhutan,787424,3,Asia
+COM,Comoros,852075,1,Africa
+GUY,Guyana,813834,16,South America
+SLB,Solomon Islands,740424,2,Oceania
+LUX,Luxembourg,654768,87,Europe
+MNE,Montenegro,616177,6,Europe
+SUR,Suriname,623237,4,South America
+CPV,Cabo Verde,598682,2,Africa
+MLT,Malta,535064,21,Europe
+BRN,Brunei,452524,17,Asia
+BLZ,Belize,410825,3,North America
+BHS,Bahamas,412623,14,North America
+MDV,Maldives,521021,7,Asia
+ISL,Iceland,375318,30,Europe
+VUT,Vanuatu,334506,1,Oceania
+BRB,Barbados,281995,6,North America
+STP,Sao Tome and Principe,231856,1,Africa
+WSM,Samoa,225681,1,Oceania
+LCA,Saint Lucia,180251,2,North America
+KIR,Kiribati,133515,0.3,Oceania
+GRD,Grenada,126183,1,North America
+TON,Tonga,107773,0.5,Oceania
+SYC,Seychelles,107118,2,Africa
+ATG,Antigua and Barbuda,94298,2,North America
+AND,Andorra,79824,3,Europe
+DMA,Dominica,72737,0.6,North America
+LIE,Liechtenstein,39870,7,Europe
+MCO,Monaco,36469,8,Europe
+SMR,San Marino,33642,2,Europe
+NRU,Nauru,12779,0.2,Oceania
+TUV,Tuvalu,11396,0.1,Oceania
+PLW,Palau,18055,0.3,Oceania
+TWN,Taiwan,23923276,755,Asia
+HKG,Hong Kong,7491609,382,Asia

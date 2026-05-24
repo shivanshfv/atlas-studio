@@ -1,0 +1,22 @@
+{
+  "name": "atlas-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Drop in world data. See it on a map. Browser-only — no backend, no upload.",
+  "license": "MIT",
+  "homepage": "./",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "validate": "python3 scripts/validate.py",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "map",
+    "geojson",
+    "csv",
+    "choropleth",
+    "leaflet",
+    "data-visualization",
+    "geographic"
+  ]
+}

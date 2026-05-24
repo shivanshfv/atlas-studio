@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "name": "Major Global Container Ports",
+    "source": "World Shipping Council / UNCTAD public rankings; coordinates from public gazetteers.",
+    "updated": "2026-05"
+  },
+  "features": [
+    { "type": "Feature", "properties": { "name": "Shanghai", "country": "China", "teu_millions": 49.2, "rank": 1 }, "geometry": { "type": "Point", "coordinates": [121.81, 30.62] } },
+    { "type": "Feature", "properties": { "name": "Singapore", "country": "Singapore", "teu_millions": 39.0, "rank": 2 }, "geometry": { "type": "Point", "coordinates": [103.85, 1.29] } },
+    { "type": "Feature", "properties": { "name": "Ningbo-Zhoushan", "country": "China", "teu_millions": 35.3, "rank": 3 }, "geometry": { "type": "Point", "coordinates": [121.85, 29.87] } },
+    { "type": "Feature", "properties": { "name": "Shenzhen", "country": "China", "teu_millions": 30.0, "rank": 4 }, "geometry": { "type": "Point", "coordinates": [114.27, 22.54] } },
+    { "type": "Feature", "properties": { "name": "Qingdao", "country": "China", "teu_millions": 26.9, "rank": 5 }, "geometry": { "type": "Point", "coordinates": [120.32, 36.07] } },
+    { "type": "Feature", "properties": { "name": "Guangzhou", "country": "China", "teu_millions": 24.8, "rank": 6 }, "geometry": { "type": "Point", "coordinates": [113.43, 22.74] } },
+    { "type": "Feature", "properties": { "name": "Busan", "country": "South Korea", "teu_millions": 22.7, "rank": 7 }, "geometry": { "type": "Point", "coordinates": [129.07, 35.10] } },
+    { "type": "Feature", "properties": { "name": "Tianjin", "country": "China", "teu_millions": 21.8, "rank": 8 }, "geometry": { "type": "Point", "coordinates": [117.74, 39.00] } },
+    { "type": "Feature", "properties": { "name": "Hong Kong", "country": "China (SAR)", "teu_millions": 14.4, "rank": 9 }, "geometry": { "type": "Point", "coordinates": [114.13, 22.32] } },
+    { "type": "Feature", "properties": { "name": "Rotterdam", "country": "Netherlands", "teu_millions": 13.5, "rank": 10 }, "geometry": { "type": "Point", "coordinates": [4.13, 51.95] } },
+    { "type": "Feature", "properties": { "name": "Jebel Ali (Dubai)", "country": "UAE", "teu_millions": 14.4, "rank": 11 }, "geometry": { "type": "Point", "coordinates": [55.06, 25.01] } },
+    { "type": "Feature", "properties": { "name": "Port Klang", "country": "Malaysia", "teu_millions": 13.2, "rank": 12 }, "geometry": { "type": "Point", "coordinates": [101.39, 3.00] } },
+    { "type": "Feature", "properties": { "name": "Antwerp-Bruges", "country": "Belgium", "teu_millions": 13.5, "rank": 13 }, "geometry": { "type": "Point", "coordinates": [4.31, 51.26] } },
+    { "type": "Feature", "properties": { "name": "Xiamen", "country": "China", "teu_millions": 12.4, "rank": 14 }, "geometry": { "type": "Point", "coordinates": [118.08, 24.49] } },
+    { "type": "Feature", "properties": { "name": "Tanjung Pelepas", "country": "Malaysia", "teu_millions": 10.5, "rank": 15 }, "geometry": { "type": "Point", "coordinates": [103.55, 1.36] } },
+    { "type": "Feature", "properties": { "name": "Kaohsiung", "country": "Taiwan", "teu_millions": 9.9, "rank": 16 }, "geometry": { "type": "Point", "coordinates": [120.30, 22.61] } },
+    { "type": "Feature", "properties": { "name": "Los Angeles", "country": "USA", "teu_millions": 9.9, "rank": 17 }, "geometry": { "type": "Point", "coordinates": [-118.27, 33.74] } },
+    { "type": "Feature", "properties": { "name": "Long Beach", "country": "USA", "teu_millions": 9.1, "rank": 18 }, "geometry": { "type": "Point", "coordinates": [-118.21, 33.76] } },
+    { "type": "Feature", "properties": { "name": "Hamburg", "country": "Germany", "teu_millions": 7.7, "rank": 19 }, "geometry": { "type": "Point", "coordinates": [9.93, 53.55] } },
+    { "type": "Feature", "properties": { "name": "New York / New Jersey", "country": "USA", "teu_millions": 9.5, "rank": 20 }, "geometry": { "type": "Point", "coordinates": [-74.15, 40.66] } },
+    { "type": "Feature", "properties": { "name": "Laem Chabang", "country": "Thailand", "teu_millions": 8.7, "rank": 21 }, "geometry": { "type": "Point", "coordinates": [100.88, 13.08] } },
+    { "type": "Feature", "properties": { "name": "Colombo", "country": "Sri Lanka", "teu_millions": 7.3, "rank": 22 }, "geometry": { "type": "Point", "coordinates": [79.84, 6.94] } },
+    { "type": "Feature", "properties": { "name": "Piraeus", "country": "Greece", "teu_millions": 5.0, "rank": 23 }, "geometry": { "type": "Point", "coordinates": [23.61, 37.94] } },
+    { "type": "Feature", "properties": { "name": "Valencia", "country": "Spain", "teu_millions": 5.1, "rank": 24 }, "geometry": { "type": "Point", "coordinates": [-0.31, 39.45] } },
+    { "type": "Feature", "properties": { "name": "Santos", "country": "Brazil", "teu_millions": 4.9, "rank": 25 }, "geometry": { "type": "Point", "coordinates": [-46.30, -23.96] } },
+    { "type": "Feature", "properties": { "name": "Mumbai (JNPT)", "country": "India", "teu_millions": 6.4, "rank": 26 }, "geometry": { "type": "Point", "coordinates": [72.95, 18.95] } },
+    { "type": "Feature", "properties": { "name": "Durban", "country": "South Africa", "teu_millions": 2.8, "rank": 27 }, "geometry": { "type": "Point", "coordinates": [31.04, -29.87] } },
+    { "type": "Feature", "properties": { "name": "Tokyo", "country": "Japan", "teu_millions": 4.3, "rank": 28 }, "geometry": { "type": "Point", "coordinates": [139.78, 35.63] } },
+    { "type": "Feature", "properties": { "name": "Yokohama", "country": "Japan", "teu_millions": 2.9, "rank": 29 }, "geometry": { "type": "Point", "coordinates": [139.65, 35.45] } },
+    { "type": "Feature", "properties": { "name": "Vancouver", "country": "Canada", "teu_millions": 3.5, "rank": 30 }, "geometry": { "type": "Point", "coordinates": [-123.10, 49.29] } }
+  ]
+}
